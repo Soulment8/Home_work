@@ -1,0 +1,4 @@
+﻿  5.3.cpp
+C:\Users\admin\Desktop\Home_work\05\5.3\5.3\5.3.cpp(164,1): warning C4715: Triangle::check: значение возвращается не при всех путях выполнения
+C:\Users\admin\Desktop\Home_work\05\5.3\5.3\5.3.cpp(341,1): warning C4715: Quadrangel::check: значение возвращается не при всех путях выполнения
+  5.3.vcxproj -> C:\Users\admin\Desktop\Home_work\05\5.3\x64\Debug\5.3.exe
